@@ -6,12 +6,43 @@ I'm a Wellington-based Bachelor of Information Technology graduate with hands-on
 My main development interests are PHP, MVC architecture, MySQL, JavaScript and WordPress. I'm currently developing my skills with Laravel and looking for an opportunity to move into a professional web development role.
 
 🛠️ Technologies & Skills
-Backend: PHP, Object-Oriented PHP, MVC, MySQL, PDO
-Frontend: HTML5, CSS3, JavaScript, jQuery
-Web: WordPress, Divi, Elementor
-APIs: REST APIs, Fetch API, API integration
-Tools: Git, GitHub, phpMyAdmin
-Currently learning: Laravel
+
+Backend
+
+PHP
+Object-Oriented PHP
+MVC Architecture
+MySQL
+PDO
+
+Frontend
+
+HTML5
+CSS3
+JavaScript
+jQuery
+
+Web & CMS
+
+WordPress
+Divi
+Elementor
+
+APIs
+
+REST APIs
+Fetch API
+API Integration
+
+Tools
+
+Git
+GitHub
+phpMyAdmin
+
+Currently Learning
+
+Laravel
 🚀 Featured Projects
 PHP MVC CMS
 
@@ -28,27 +59,27 @@ Media management
 Content moderation
 Database-driven content
 
-🌐 Live project
+🌐 Live Project
 
-PHP E-Commerce Projects
+🛒 PHP E-Commerce Projects
 
 Practical e-commerce applications developed with PHP and MySQL, including payment integration and testing.
 
 Technologies: PHP · MySQL · JavaScript
 
-JavaScript & API Projects
+🌐 JavaScript & API Projects
 
 Browser-based applications using JavaScript and external APIs to retrieve and display data dynamically.
 
 Technologies: JavaScript · Fetch API · HTML5 · CSS3
 
-Procedural PHP → MVC
+🔄 Procedural PHP → MVC
 
 A development project exploring the progression from procedural PHP toward a structured MVC architecture.
 
-Technologies: PHP · OOP · PDO · MVC
+Technologies: PHP · Object-Oriented PHP · PDO · MVC
 
-🌐 Web Projects
+💻 Web Projects
 
 I've also built websites for businesses and community organisations using WordPress, Divi, Elementor, HTML, CSS and JavaScript.
 
@@ -60,7 +91,7 @@ I'm currently focused on:
 
 Improving my PHP development skills
 Learning Laravel
-Developing stronger understanding of modern web development practices
+Developing a stronger understanding of modern web development practices
 Building practical web applications
 Preparing for a professional web development role
 🌐 Portfolio
