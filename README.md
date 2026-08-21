@@ -1,16 +1,76 @@
-## Hi there 👋
+Hi, I'm Mikey 👋
+IT Graduate | Web Developer | PHP | JavaScript | MySQL
 
-<!--
-**nzwebgeek/nzwebgeek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Wellington-based Bachelor of Information Technology graduate with hands-on experience building websites and practical web applications.
 
-Here are some ideas to get you started:
+My main development interests are PHP, MVC architecture, MySQL, JavaScript and WordPress. I'm currently developing my skills with Laravel and looking for an opportunity to move into a professional web development role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technologies & Skills
+Backend: PHP, Object-Oriented PHP, MVC, MySQL, PDO
+Frontend: HTML5, CSS3, JavaScript, jQuery
+Web: WordPress, Divi, Elementor
+APIs: REST APIs, Fetch API, API integration
+Tools: Git, GitHub, phpMyAdmin
+Currently learning: Laravel
+🚀 Featured Projects
+PHP MVC CMS
+
+A custom PHP/MySQL content management system developed using MVC architecture and object-oriented PHP.
+
+Features include:
+
+User registration and login
+Administrator authentication and dashboard
+Password recovery
+Blog post management
+Comment management
+Media management
+Content moderation
+Database-driven content
+
+🌐 Live project
+
+PHP E-Commerce Projects
+
+Practical e-commerce applications developed with PHP and MySQL, including payment integration and testing.
+
+Technologies: PHP · MySQL · JavaScript
+
+JavaScript & API Projects
+
+Browser-based applications using JavaScript and external APIs to retrieve and display data dynamically.
+
+Technologies: JavaScript · Fetch API · HTML5 · CSS3
+
+Procedural PHP → MVC
+
+A development project exploring the progression from procedural PHP toward a structured MVC architecture.
+
+Technologies: PHP · OOP · PDO · MVC
+
+🌐 Web Projects
+
+I've also built websites for businesses and community organisations using WordPress, Divi, Elementor, HTML, CSS and JavaScript.
+
+My portfolio includes both real-world website projects and personal development projects.
+
+📚 Current Focus
+
+I'm currently focused on:
+
+Improving my PHP development skills
+Learning Laravel
+Developing stronger understanding of modern web development practices
+Building practical web applications
+Preparing for a professional web development role
+🌐 Portfolio
+
+https://nzwebgeek.co.nz/
+
+📫 Contact
+
+I'm interested in Junior Web Developer, Web Developer, PHP Developer, WordPress Developer and related entry-level IT opportunities.
+
+You can contact me through my portfolio:
+
+https://nzwebgeek.co.nz/
