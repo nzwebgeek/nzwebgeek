@@ -3,7 +3,7 @@ Junior Web Developer | PHP, JavaScript, MySQL & WordPress
 
 I'm a Wellington-based Bachelor of Information Technology graduate with hands-on experience building websites and practical web applications.
 
-My main development interests are PHP, MVC architecture, MySQL, JavaScript and WordPress. I'm currently developing my skills with Laravel and looking for an opportunity to move into a professional web development role.
+My main development interests are PHP, MVC architecture, MySQL, JavaScript and WordPress. I'm currently developing my skills with Laravel and I'm currently seeking a junior web development role where I can contribute to real-world projects while continuing to grow as a developer.
 
 🛠️ Technologies & Skills
 
