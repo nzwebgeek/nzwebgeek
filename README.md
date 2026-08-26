@@ -22,54 +22,43 @@ I'm currently looking for a **junior web development role** where I can contribu
 
 ## 🚀 Featured Projects
 
-### 🏗️ PHP MVC CMS
+### 🏗️ Legacy PHP CMS → MVC
 
-A custom PHP/MySQL content management system developed using object-oriented PHP and MVC architecture.
+An ongoing refactoring project exploring how a legacy procedural PHP CMS can be incrementally transformed into a more maintainable MVC application.
 
-**Key features:**
+The project focuses on architecture, separation of concerns, database access, authentication, security and modern PHP development practices.
 
-* User registration and authentication
-* Administrator dashboard
-* Password recovery
-* Blog post management
-* Comment management
-* Media management
-* Content moderation
-* Database-driven content
+**Technologies:** PHP · OOP · MVC · PDO · MySQL · Composer
 
-**Technologies:** PHP · MySQL · PDO · OOP · MVC
-
-[View project →](https://github.com/nzwebgeek/php-mvc-cms)
+[View project →](https://github.com/nzwebgeek/stage-three)
 
 ---
 
-### 🛒 PHP E-Commerce Applications
+### 🛒 PHP E-Commerce + Stripe
 
-Practical e-commerce applications built with PHP and MySQL, including payment integration and testing.
+A PHP/MySQL e-commerce application exploring product management, shopping functionality and payment integration using Stripe.
 
 **Technologies:** PHP · MySQL · JavaScript · Stripe
 
-[View my repositories →](https://github.com/nzwebgeek?tab=repositories)
+[View project →](https://github.com/nzwebgeek/ecom-store-stripe-2026)
 
 ---
 
-### 🎬 JavaScript & API Applications
+### 🎬 JavaScript Movie API
 
-Browser-based applications built with JavaScript and external APIs to retrieve, process and display data dynamically.
+A browser-based application that consumes the OMDb API to retrieve and display movie information dynamically.
 
-**Technologies:** JavaScript · REST APIs · Fetch API · HTML5 · CSS3
+**Technologies:** JavaScript · Axios · REST API · HTML5 · CSS3
 
-[View my repositories →](https://github.com/nzwebgeek?tab=repositories)
+[View project →](https://github.com/nzwebgeek/movie-site-api)
 
 ---
 
-### 🔄 Procedural PHP → MVC
+### 🧩 PHP MVC CMS
 
-A development project exploring the progression from procedural PHP toward a structured object-oriented MVC architecture.
+A custom PHP/MySQL content management system built using object-oriented PHP, PDO, Composer and a custom MVC architecture.
 
-**Technologies:** PHP · OOP · PDO · MVC
-
-[View project →](https://github.com/nzwebgeek?tab=repositories)
+[View project →](https://github.com/nzwebgeek/php-mvc-cms)
 
 ---
 
@@ -89,11 +78,11 @@ WordPress · Divi · Elementor
 
 **APIs**
 
-REST APIs · Fetch API · API Integration
+REST APIs · Fetch API · Axios · API Integration
 
 **Tools**
 
-Git · GitHub · phpMyAdmin
+Git · GitHub · Composer · phpMyAdmin
 
 ---
 
