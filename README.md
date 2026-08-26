@@ -1,107 +1,129 @@
-Hi, I'm Mikey 👋
-Junior Web Developer | PHP, JavaScript, MySQL & WordPress
+# Hi, I'm Mikey 👋
+
+### Junior Web Developer | PHP · JavaScript · MySQL · WordPress
 
 I'm a Wellington-based Bachelor of Information Technology graduate with hands-on experience building websites and practical web applications.
 
-My main development interests are PHP, MVC architecture, MySQL, JavaScript and WordPress. I'm currently developing my skills with Laravel and I'm currently seeking a junior web development role where I can contribute to real-world projects while continuing to grow as a developer.
+I enjoy building database-driven applications, business websites and e-commerce solutions, with a particular interest in PHP, MVC architecture, MySQL and JavaScript.
 
-🛠️ Technologies & Skills
+I'm currently looking for a **junior web development role** where I can contribute to real-world projects while continuing to grow as a developer. I'm also open to **freelance web development opportunities**.
 
-Backend
+---
 
-PHP
-Object-Oriented PHP
-MVC Architecture
-MySQL
-PDO
+## 🛠️ What I Build
 
-Frontend
+* 🌐 Business and community websites
+* 💻 PHP/MySQL web applications
+* 🛒 E-commerce websites and applications
+* 🔌 JavaScript applications using REST APIs
+* 📝 WordPress websites and CMS solutions
 
-HTML5
-CSS3
-JavaScript
-jQuery
+---
 
-Web & CMS
+## 🚀 Featured Projects
 
-WordPress
-Divi
-Elementor
+### 🏗️ PHP MVC CMS
 
-APIs
+A custom PHP/MySQL content management system developed using object-oriented PHP and MVC architecture.
 
-REST APIs
-Fetch API
-API Integration
+**Key features:**
 
-Tools
+* User registration and authentication
+* Administrator dashboard
+* Password recovery
+* Blog post management
+* Comment management
+* Media management
+* Content moderation
+* Database-driven content
 
-Git
-GitHub
-phpMyAdmin
+**Technologies:** PHP · MySQL · PDO · OOP · MVC
 
-Currently exploring: Laravel and modern web development practices.
+[View project →](https://github.com/nzwebgeek/php-mvc-cms)
 
-Laravel
-🚀 Featured Projects
-PHP MVC CMS
+---
 
-A custom PHP/MySQL content management system developed using MVC architecture and object-oriented PHP.
+### 🛒 PHP E-Commerce Applications
 
-Features include:
+Practical e-commerce applications built with PHP and MySQL, including payment integration and testing.
 
-User registration and login
-Administrator authentication and dashboard
-Password recovery
-Blog post management
-Comment management
-Media management
-Content moderation
-Database-driven content
+**Technologies:** PHP · MySQL · JavaScript · Stripe
 
-🌐 Live Project
+[View my repositories →](https://github.com/nzwebgeek?tab=repositories)
 
-🛒 PHP E-Commerce Projects
+---
 
-Practical e-commerce applications developed with PHP and MySQL, including payment integration and testing.
+### 🎬 JavaScript & API Applications
 
-Technologies: PHP · MySQL · JavaScript
+Browser-based applications built with JavaScript and external APIs to retrieve, process and display data dynamically.
 
-🌐 JavaScript & API Projects
+**Technologies:** JavaScript · REST APIs · Fetch API · HTML5 · CSS3
 
-Browser-based applications using JavaScript and external APIs to retrieve and display data dynamically.
+[View my repositories →](https://github.com/nzwebgeek?tab=repositories)
 
-Technologies: JavaScript · Fetch API · HTML5 · CSS3
+---
 
-🔄 Procedural PHP → MVC
+### 🔄 Procedural PHP → MVC
 
-A development project exploring the progression from procedural PHP toward a structured MVC architecture.
+A development project exploring the progression from procedural PHP toward a structured object-oriented MVC architecture.
 
-Technologies: PHP · Object-Oriented PHP · PDO · MVC
+**Technologies:** PHP · OOP · PDO · MVC
 
-💻 Web Projects
+[View project →](https://github.com/nzwebgeek?tab=repositories)
 
-I've also built websites for businesses and community organisations using WordPress, Divi, Elementor, HTML, CSS and JavaScript.
+---
 
-My portfolio includes both real-world website projects and personal development projects.
+## 💻 Technical Skills
 
-📚 Current Focus
+**Backend**
 
-I'm currently focused on:
+PHP · Object-Oriented PHP · MVC · PDO · MySQL
 
-Improving my PHP development skills
-Learning Laravel
-Developing a stronger understanding of modern web development practices
-Building practical web applications
-Preparing for a professional web development role
-🌐 Portfolio
+**Frontend**
 
-https://nzwebgeek.co.nz/
+HTML5 · CSS3 · JavaScript · jQuery
 
-📫 Contact
+**Web & CMS**
 
-I'm interested in Junior Web Developer, Web Developer, PHP Developer, WordPress Developer and related entry-level IT opportunities.
+WordPress · Divi · Elementor
 
-You can contact me through my portfolio:
+**APIs**
+
+REST APIs · Fetch API · API Integration
+
+**Tools**
+
+Git · GitHub · phpMyAdmin
+
+---
+
+## 📚 Currently Learning
+
+I'm currently developing my skills in:
+
+* Laravel
+* Modern PHP development practices
+* Testing and code quality
+* Building production-ready web applications
+
+---
+
+## 🌐 Portfolio
+
+[Visit my portfolio →](https://nzwebgeek.co.nz/)
+
+---
+
+## 📫 Open to Opportunities
+
+I'm interested in:
+
+* Junior Web Developer roles
+* Junior PHP Developer roles
+* WordPress Developer roles
+* Web development opportunities
+* Freelance website and web development projects
+
+If you're interested in working together, you can find my portfolio and contact details here:
 
 https://nzwebgeek.co.nz/
