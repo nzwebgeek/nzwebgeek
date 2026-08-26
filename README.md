@@ -1,5 +1,5 @@
 Hi, I'm Mikey 👋
-IT Graduate | Web Developer | PHP | JavaScript | MySQL
+Junior Web Developer | PHP, JavaScript, MySQL & WordPress
 
 I'm a Wellington-based Bachelor of Information Technology graduate with hands-on experience building websites and practical web applications.
 
@@ -40,7 +40,7 @@ Git
 GitHub
 phpMyAdmin
 
-Currently Learning
+Currently exploring: Laravel and modern web development practices.
 
 Laravel
 🚀 Featured Projects
